@@ -1,0 +1,99 @@
+{
+  "Name": "Chizhik",
+  "Tables": {
+    "TotalTables": 10,
+    "FreeTables": 2,
+    "OccupiedTables": 8,
+    "IsReservationAvailable": true,
+    "FreeTablesList": [
+      {
+        "Id": 1,
+        "Number": 5,
+        "Capacity": 4,
+        "IsWindowSeat": true,
+        "Status": "Свободен",
+        "Location": {
+          "Floor": 1,
+          "Zone": "Основной зал"
+        }
+      },
+      {
+        "Id": 3,
+        "Number": 12,
+        "Capacity": 6,
+        "IsWindowSeat": false,
+        "Status": "Свободен",
+        "Location": {
+          "Floor": 1,
+          "Zone": "Терраса"
+        }
+      }
+    ]
+  },
+  "Menu": {
+    "TotalDishes": 6,
+    "MenuTypeToday": "Итальянская",
+    "AvailableMenuTypes": [
+      "Итальянская",
+      "Японская",
+      "Мексиканская",
+      "Русская",
+      "Французская",
+      "Индийская",
+      "Грузинская"
+    ],
+    "Dishes": [
+      { "Name": "Карбонара", "Price": 650, "Weight": 300 },
+      { "Name": "Тирамису", "Price": 380, "Weight": 150 },
+      { "Name": "Пицца Маргарита", "Price": 720, "Weight": 450 },
+      { "Name": "Ризотто с грибами", "Price": 590, "Weight": 320 },
+      { "Name": "Лазанья", "Price": 680, "Weight": 400 },
+      { "Name": "Лимонад", "Price": 180, "Weight": 300 }
+    ],
+    "KidsMenu": [
+      { "Name": "Макароны", "Price": 200, "Weight": 200 },
+      { "Name": "Картофельное пюре", "Price": 150, "Weight": 200 },
+      { "Name": "Куриные котлеты", "Price": 220, "Weight": 150 },
+      { "Name": "Куриные наггетсы", "Price": 250, "Weight": 150 },
+      { "Name": "Сок яблочный", "Price": 120, "Weight": 200 },
+      { "Name": "Сок апельсиновый", "Price": 120, "Weight": 200 }
+    ]
+  },
+  "Waiters": {
+    "TotalWaiters": 4,
+    "ShiftToday": "Вечерняя",
+    "AvailableShifts": ["Утренняя", "Дневная", "Вечерняя"],
+    "WaitersList": [
+      {
+        "Id": 1,
+        "Name": "Алексей",
+        "Surname": "Смирнов",
+        "Schedule": { "Shift": "Вечерняя", "Days": "Пн-Пт" }
+      },
+      {
+        "Id": 2,
+        "Name": "Анна",
+        "Surname": "Козлова",
+        "Schedule": { "Shift": "Вечерняя", "Days": "Пн-Пт" }
+      },
+      {
+        "Id": 3,
+        "Name": "Дмитрий",
+        "Surname": "Волков",
+        "Schedule": { "Shift": "Вечерняя", "Days": "Пн-Пт" }
+      },
+      {
+        "Id": 4,
+        "Name": "Елена",
+        "Surname": "Новикова",
+        "Schedule": { "Shift": "Вечерняя", "Days": "Пн-Пт" }
+      }
+    ],
+    "SeniorWaiter": {
+      "Id": 1,
+      "Name": "Алексей",
+      "Surname": "Смирнов",
+      "Schedule": { "Shift": "Вечерняя", "Days": "Пн-Пт" }
+    }
+  }
+}
